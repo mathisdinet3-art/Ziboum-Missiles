@@ -1,0 +1,55 @@
+{
+  "namespace": "crafting",
+
+  "cell_image_classic@crafting.cell_image": {
+    "color": [0.58, 0.30, 0.92]
+  },
+
+  "cell_image_normal@crafting.cell_image": {
+    "color": [0.66, 0.43, 0.96]
+  },
+
+  "cell_image_invert@crafting.cell_image": {
+    "color": [0.38, 0.18, 0.67]
+  },
+
+  "cell_image_red@crafting.cell_image": {
+    "color": [0.72, 0.30, 0.94]
+  },
+
+  "cell_image_selected@common.cell_image": {
+    "color": [0.82, 0.55, 1.0]
+  },
+
+  "cell_image_darkgrey@crafting.cell_image": {
+    "color": [0.30, 0.16, 0.48]
+  },
+
+  "cell_image_recipe_default@crafting.cell_image": {
+    "color": [0.62, 0.35, 0.90]
+  },
+
+  "cell_image_recipe_group_head_collapsed@crafting.cell_image": {
+    "color": [0.72, 0.45, 0.98]
+  },
+
+  "cell_image_recipe_group_head_expanded@crafting.cell_image": {
+    "color": [0.42, 0.20, 0.70]
+  },
+
+  "cell_image_recipe_group_item@crafting.cell_image": {
+    "color": [0.52, 0.28, 0.82]
+  },
+
+  "cell_image_recipe_selected@crafting.cell_image": {
+    "color": [0.86, 0.62, 1.0]
+  },
+
+  "cell_image_recipe_default_red@crafting.cell_image": {
+    "color": [0.68, 0.30, 0.90]
+  },
+
+  "player_inventory/common_panel/bg_image": {
+    "color": [0.52, 0.30, 0.78]
+  }
+}
