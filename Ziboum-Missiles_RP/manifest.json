@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ziboum-Missiles - Resources",
+    "description": "Ressources visuelles du mod Ziboum-Missiles.",
+    "uuid": "8c4f04be-2c5d-4d9a-a03e-4e4f1c3e9b12",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "f6b0d2e4-9a7c-4e1f-8b3d-5c7e9f1a2b34",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
