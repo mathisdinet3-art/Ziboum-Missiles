@@ -1,0 +1,1 @@
+Place ici l'image d'accueil optimisée fournie pour Ziboum-Missiles. Nom prévu : ziboum_loading.webp. Bedrock ne permet pas à un add-on classique d'afficher cette image comme écran natif de chargement du monde ; elle est conservée comme ressource graphique du projet et pourra servir à une interface personnalisée compatible.
