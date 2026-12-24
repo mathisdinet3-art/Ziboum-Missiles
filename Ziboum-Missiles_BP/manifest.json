@@ -1,0 +1,46 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ziboum-Missiles - Behavior",
+    "description": "Comportements et accueil du mod Ziboum-Missiles.",
+    "uuid": "7b3e93ad-1b4c-4c8f-9f2d-3d3f0b2d8a11",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "d4d7d0bc-32b7-4a2d-b1ab-7e6a5e1f6c22",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "e5a9c1d2-8f4b-4d6c-9a7e-2b1f3c5d7e90",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.15.0"
+    }
+  ]
+}
