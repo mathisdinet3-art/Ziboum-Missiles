@@ -1,0 +1,42 @@
+name: Build Minecraft Bedrock Add-on
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate JSON files
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          files = list(Path("Ziboum-Missiles_BP").rglob("*.json")) + list(Path("Ziboum-Missiles_RP").rglob("*.json"))
+          for path in files:
+              with path.open(encoding="utf-8") as f:
+                  json.load(f)
+              print(f"OK: {path}")
+          PY
+
+      - name: Package Bedrock add-on
+        run: |
+          mkdir -p dist
+          cd "$GITHUB_WORKSPACE"
+          zip -r dist/Ziboum-Missiles.mcaddon Ziboum-Missiles_BP Ziboum-Missiles_RP
+
+      - name: Upload .mcaddon
+        uses: actions/upload-artifact@v4
+        with:
+          name: Ziboum-Missiles-Bedrock
+          path: dist/Ziboum-Missiles.mcaddon
+          if-no-files-found: error
+          retention-days: 30
