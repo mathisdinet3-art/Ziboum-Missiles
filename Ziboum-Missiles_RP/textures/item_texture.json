@@ -7,6 +7,12 @@
     },
     "energy_key": {
       "textures": "textures/items/amethyst_shard"
+    },
+    "silo_icon": {
+      "textures": "textures/blocks/stone"
+    },
+    "energy_silo_icon": {
+      "textures": "textures/blocks/amethyst_block"
     }
   }
 }
