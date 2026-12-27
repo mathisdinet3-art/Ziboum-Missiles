@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ziboum:missile_silo",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "Silo à missiles"
+      },
+      "minecraft:icon": "silo_icon",
+      "minecraft:max_stack_size": 64,
+      "minecraft:block_placer": {
+        "block": "ziboum:missile_silo"
+      }
+    }
+  }
+}
