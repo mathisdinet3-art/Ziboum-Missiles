@@ -1,0 +1,11 @@
+{
+  "format_version": [
+    "1.16.0"
+  ],
+  "ziboum:missile_silo": {
+    "textures": "stone"
+  },
+  "ziboum:nuclear_silo": {
+    "textures": "amethyst_block"
+  }
+}
