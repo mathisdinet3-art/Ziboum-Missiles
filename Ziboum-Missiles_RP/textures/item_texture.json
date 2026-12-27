@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "Ziboum-Missiles",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "launch_key": {
+      "textures": "textures/items/iron_ingot"
+    },
+    "energy_key": {
+      "textures": "textures/items/amethyst_shard"
+    }
+  }
+}
