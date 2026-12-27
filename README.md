@@ -1,26 +1,22 @@
 # Ziboum-Missiles
 
-Add-on expérimental pour **Minecraft Bedrock Edition** : missiles et bombes entièrement fictifs, conçus comme des objets de gameplay.
+Add-on expérimental pour **Minecraft Bedrock Edition**. Les missiles et silos sont des éléments fictifs de gameplay.
 
-## Contenu prévu
-- Missile classique : projectile avec effet d'explosion et fumée.
-- Missile nucléaire fictif : grand effet visuel stylisé en forme de champignon, sans référence à une arme réelle.
-- Bombe classique : objet lançable.
-- Bombe à fragmentation fictive : effets visuels secondaires dans le jeu.
-- Bombe énergétique : explosion violette et particules lumineuses.
+## Fonctionnalités présentes dans le dépôt
+- Silo à missiles classique et clé de lancement.
+- Silo énergétique violet et clé énergétique.
+- Animation de lancement avec fumée et particules.
+- Effet classique compact et champignon énergétique stylisé.
+- Interface d'accueil Ziboum conservée.
+- Deux concepts 3D de silos générés avec Meshy.
 
 ## Structure
-- `Ziboum-Missiles_BP/` : pack de comportement (objets, entités et recettes).
-- `Ziboum-Missiles_RP/` : pack de ressources (textures, sons et particules).
-- `docs/` : notes de développement et installation.
+- `Ziboum-Missiles_BP/` : blocs, objets et scripts.
+- `Ziboum-Missiles_RP/` : correspondances de textures et icônes.
+- `docs/` : notes de développement et commandes de test.
 
-## Installation (quand le pack sera assemblé)
-1. Télécharger le dépôt en ZIP.
-2. Importer le fichier `.mcaddon` dans Minecraft Bedrock.
-3. Activer les deux packs dans les paramètres du monde.
-4. Tester d'abord dans un monde de création.
+## Test en jeu
+Le pack n'est pas encore assemblé en fichier `.mcaddon` et doit être testé dans Minecraft Bedrock avant une diffusion publique.
+Voir [docs/JEU-SILOS.md](docs/JEU-SILOS.md) pour les commandes de test.
 
-## État du projet
-Le dépôt contient le socle initial. Les textures et effets finaux seront ajoutés progressivement.
-
-> Projet de jeu vidéo uniquement : tous les missiles, bombes, explosions et effets sont fictifs et ne décrivent pas de dispositifs réels.
+> Projet de jeu vidéo uniquement : les effets sont décoratifs. Ils ne détruisent aucun bloc, ne blessent aucune entité et ne décrivent pas de dispositifs réels.
