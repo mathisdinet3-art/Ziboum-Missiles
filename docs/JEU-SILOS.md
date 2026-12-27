@@ -6,9 +6,22 @@
 - Clé de lancement : `ziboum:launch_key`, utilisée sur le silo classique.
 - Clé énergétique : `ziboum:energy_key`, utilisée sur le silo énergétique.
 
+## Commandes de test
+Dans un monde avec les commandes activées :
+```mcfunction
+/give @s ziboum:missile_silo
+/give @s ziboum:nuclear_silo
+/give @s ziboum:launch_key
+/give @s ziboum:energy_key
+```
+
+Place un silo, puis utilise la clé correspondante dessus.
+
 ## Gameplay
-Utiliser la clé correspondante sur le bloc déclenche une animation de lancement en particules.
+L'utilisation de la clé déclenche une animation de lancement en particules.
 Le missile classique produit un effet visuel compact. Le silo énergétique produit un champignon de fumée stylisé.
 
-Les effets sont décoratifs : ils ne détruisent aucun bloc et ne blessent aucune entité.
-Les modèles 3D Meshy sont des assets de présentation à importer/adapter dans Blockbench avant leur intégration au pack Bedrock.
+Les effets sont décoratifs : ils ne détruisent aucun bloc et ne blessent aucune entité. La trajectoire est une animation de particules, pas une simulation physique.
+
+## Modèles 3D
+Deux concepts de silos ont été générés avec Meshy. Les modèles GLB ne sont pas encore intégrés au pack : ils devront être importés et adaptés dans Blockbench avant leur utilisation dans Minecraft Bedrock.
